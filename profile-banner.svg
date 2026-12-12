@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Sampreeth Rachuri | Computer Science and Engineering</title>
+  <desc id="desc">Navy and teal developer banner with an isometric code processor and animated circuit traces.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102438"/><stop offset="1" stop-color="#204858"/></linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3b6477"/><stop offset="1" stop-color="#1b394c"/></linearGradient>
+    <linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#153b4b"/><stop offset="1" stop-color="#102b3d"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a9c9dc" stroke-opacity=".09"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="958" height="298" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .signal {stroke-dasharray:9 170;animation:travel 5s linear infinite;}
+    @keyframes travel {from {stroke-dashoffset:179} to {stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){.signal{animation:none;}}
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="960" height="300" fill="url(#bg)"/>
+    <rect width="960" height="300" fill="url(#grid)"/>
+    <g font-family="Arial, sans-serif">
+      <text x="56" y="116" font-size="51" font-weight="700" letter-spacing="-1.8" fill="#f2f8ff">Sampreeth Rachuri</text>
+      <text x="59" y="153" font-size="20" fill="#c9dce8">Computer Science &amp; Engineering</text>
+      <text x="59" y="191" font-family="monospace" font-size="15" fill="#9aead9">&gt; Building. Securing. Engineering.</text>
+      <path d="M58 222H557" stroke="#547585"/>
+      <text x="59" y="249" font-family="monospace" font-size="11.5" letter-spacing=".25" fill="#c1d7e4">WEB DEVELOPMENT / DISTRIBUTED SYSTEMS / CYBERSECURITY</text>
+    </g>
+    <!-- One unified isometric processor illustration, not a dashboard or a flowchart. -->
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <!-- Fine board traces, beneath the processor. -->
+      <g fill="none" stroke="#6b9cac" stroke-width="1.25" opacity=".65">
+        <path d="M681 118L638 93H611L590 72V47M700 107L660 84V59L634 44M723 92L684 70V34H714M847 91L878 73H913L939 47V27M872 106L909 85H947M893 130L925 112H949M687 190L651 211H617L595 234V257M713 205L675 227V256H642M743 220L715 236V271H746M850 205L885 225H922L943 246V274M875 191L915 214H949M900 165L936 186H949"/>
+      </g>
+      <g fill="none" stroke="#6ee8cb" stroke-width="2.2" opacity=".85">
+        <path class="signal" d="M681 118L638 93H611L590 72V47"/>
+        <path class="signal" d="M847 91L878 73H913L939 47V27" style="animation-delay:-2s"/>
+        <path class="signal" d="M743 220L715 236V271H746" style="animation-delay:-3.5s"/>
+        <path class="signal" d="M850 205L885 225H922L943 246V274" style="animation-delay:-1s"/>
+      </g>
+      <g fill="#15384a" stroke="#87c7d5" stroke-width="1.4">
+        <circle cx="590" cy="47" r="3.3"/><circle cx="634" cy="44" r="3.3"/><circle cx="714" cy="34" r="3.3"/>
+        <circle cx="939" cy="27" r="3.3"/><circle cx="947" cy="85" r="3.3"/><circle cx="949" cy="112" r="3.3"/>
+        <circle cx="595" cy="257" r="3.3"/><circle cx="642" cy="256" r="3.3"/><circle cx="746" cy="271" r="3.3"/>
+        <circle cx="943" cy="274" r="3.3"/><circle cx="949" cy="214" r="3.3"/><circle cx="949" cy="186" r="3.3"/>
+      </g>
+      <!-- PCB substrate, shadow and thickness. -->
+      <path d="M632 171L781 86L930 171L781 258Z" fill="#091b29" opacity=".55"/>
+      <path d="M642 157L781 237L920 157V169L781 249L642 169Z" fill="#102c3e" stroke="#487789" stroke-width="1.1"/>
+      <path d="M781 237L920 157V169L781 249Z" fill="#20485a"/>
+      <path d="M642 157L781 77L920 157L781 237Z" fill="#254e60" stroke="#82c3cc" stroke-width="1.5"/>
+      <path d="M654 157L781 84L908 157L781 230Z" fill="none" stroke="#78aebd" stroke-width=".8" stroke-dasharray="3 5" opacity=".7"/>
+      <!-- Contact pins on the exposed sides. -->
+      <g fill="none" stroke="#9fd9d4" stroke-width="3">
+        <path d="M677 169L666 175M693 178L682 184M709 187L698 193M725 196L714 202M741 205L730 211M757 214L746 220M773 223L762 229"/>
+        <path d="M789 223L800 229M805 214L816 220M821 205L832 211M837 196L848 202M853 187L864 193M869 178L880 184M885 169L896 175"/>
+      </g>
+      <!-- Main processor package with two visible faces. -->
+      <path d="M663 119L781 187L899 119V151L781 219L663 151Z" fill="#153347" stroke="#6e9eaf" stroke-width="1.3"/>
+      <path d="M781 187L899 119V151L781 219Z" fill="#28536a" stroke="#6e9eaf" stroke-width="1.2"/>
+      <path d="M663 119L781 51L899 119L781 187Z" fill="url(#chip)" stroke="#a0d7dc" stroke-width="1.6"/>
+      <path d="M674 119L781 57L888 119L781 181Z" fill="none" stroke="#87bbcb" stroke-width=".9" opacity=".8"/>
+      <!-- Recessed die and precise traces on the top surface. -->
+      <path d="M708 119L781 77L854 119L781 161Z" fill="url(#die)" stroke="#71e1c9" stroke-width="1.8"/>
+      <g fill="none" stroke="#8ed3d0" stroke-width="1.25" opacity=".8">
+        <path d="M719 107L701 97L718 87M733 99L715 89M747 91L729 81M761 83L743 73M803 89L821 79M817 97L835 87M831 105L849 95M845 113L863 103M719 131L701 141M733 139L715 149M747 147L729 157M761 155L743 165M803 149L821 159M817 141L835 151M831 133L849 143M845 125L863 135"/>
+      </g>
+      <!-- Code glyph projected onto the isometric die. -->
+      <g transform="translate(781 119) matrix(.866 .5 -.866 .5 0 0)" fill="none" stroke="#9af4de" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-18 -19L-39 0L-18 19M18 -19L39 0L18 19M8 -23L-8 23"/>
+      </g>
+      <!-- Package edge details. -->
+      <g stroke="#6e9fb2" stroke-width="1.4" opacity=".75"><path d="M677 143L766 194M677 150L766 201M796 194L885 143M796 201L885 150"/></g>
+      <path d="M781 187V219" stroke="#a0d7dc" stroke-width="1.4"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="298" rx="18" fill="none" stroke="#547585" stroke-width="2"/>
+</svg>

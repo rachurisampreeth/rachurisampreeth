@@ -1,79 +1,96 @@
-# Hi, I'm Sampreeth Rachuri 👋
+<div align="center">
+  <img src="./profile-banner.svg" width="100%" alt="Sampreeth Rachuri, Computer Science and Engineering student at CBIT. Web development, distributed systems and cybersecurity." />
+  <br /><br />
+  <a href="https://linkedin.com/in/sampreeth-rachuri-85a633384/">LinkedIn</a> &nbsp; | &nbsp;
+  <a href="https://github.com/rachurisampreeth?tab=repositories">Repositories</a> &nbsp; | &nbsp;
+  <a href="https://leetcode.com/u/sampreethrachuri/">LeetCode</a>
+</div>
 
-### Computer Science Engineering Student | Cybersecurity & Software Development
+## 01 / About me
 
-I'm a Computer Science Engineering student interested in **Cybersecurity, Software Development, and Full-Stack Development**.
+I'm a second-year Computer Science and Engineering student at **Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad**. My interests include Java backend development, distributed systems, cybersecurity and full-stack engineering.
 
-Currently learning and building projects using Java, C++, JavaScript, React, Spring Boot, SQL, and AWS.
+My projects explore durable workflow orchestration, cross-language execution, real-time telemetry, algorithmic optimization and secure database access. I'm currently developing my knowledge of system design, cloud computing and data structures, and am open to software engineering internships and technical collaborations.
 
----
+## 02 / Selected projects
 
-## 🛠️ Technologies
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rachurisampreeth/aerosaga">AeroSaga</a></h3>
+      <b>Durable drone mission workflows</b>
+      <p>Orchestrates fleet missions using Temporal, streams generated GPS telemetry over WebSockets and displays drone positions on an interactive 3D globe.</p>
+      <p><code>Java</code> <code>Temporal</code> <code>Spring Boot</code> <code>React</code> <code>CesiumJS</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>PolyglotMesh</h3>
+      <b>Multi-language runtime sandbox</b>
+      <p>Executes Python and JavaScript within a Java-hosted GraalVM environment and demonstrates cross-language object interoperability with restricted execution.</p>
+      <p><code>Java</code> <code>GraalVM</code> <code>GraalPy</code> <code>GraalJS</code> <code>Spring Boot</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rachurisampreeth/smart-traffic-signal-optimizer">Smart Traffic Signal Optimizer</a></h3>
+      <b>Algorithm-based traffic optimization</b>
+      <p>Uses knapsack-based optimization to allocate signal time according to traffic demand and priority, with a full-stack interface.</p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>React</code> <code>Algorithms</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>StyleMart</h3>
+      <b>Full-stack e-commerce application</b>
+      <p>Combines a React storefront, Spring Boot backend and MySQL database for e-commerce workflows.</p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>React</code> <code>MySQL</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>SQL Injection Investigation &amp; Prevention</h3>
+      <b>Web application security</b>
+      <p>Compares vulnerable and protected login implementations in a controlled environment to demonstrate SQL injection risks and secure database access.</p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>JDBC</code> <code>MySQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://leetcode.com/u/sampreethrachuri/">Data Structures &amp; Algorithms</a></h3>
+      <b>Algorithmic problem solving</b>
+      <p>Practicing graph algorithms, dynamic programming, greedy algorithms and complexity analysis in Java and C++.</p>
+      <p><code>Java</code> <code>C++</code> <code>Algorithms</code></p>
+    </td>
+  </tr>
+</table>
 
-### Programming
-- Java
-- C++
-- JavaScript
-- SQL
+[Browse all repositories](https://github.com/rachurisampreeth?tab=repositories)
 
-### Development
-- React
-- Spring Boot
-- REST APIs
-- MySQL
+## 03 / Technical toolkit
 
-### Cybersecurity
-- Web Application Security
-- SQL Injection
-- Digital Forensics
-- Security Monitoring
+| Area | Technologies |
+| :--- | :--- |
+| Programming | Java, C++, JavaScript, SQL, Python |
+| Backend | Spring Boot, REST APIs, WebSockets, Temporal, GraalVM |
+| Frontend | React, HTML, CSS, Vite, CesiumJS |
+| Databases | MySQL, JDBC |
+| Developer tools | Git, GitHub, Docker, Maven, VS Code, Postman |
+| Security interests | Web application security, SQL injection prevention, digital forensics, security monitoring |
+| Cloud learning | AWS, Microsoft Azure fundamentals |
 
-### Tools
-- Git
-- GitHub
-- VS Code
-- Postman
+## 04 / Courses & badges
 
----
+| Provider | Course or badge |
+| :--- | :--- |
+| AWS | Cloud Practitioner Essentials |
+| Cisco | Ethical Hacker badge |
+| Microsoft Azure fundamentals bootcamp | AZ-900 fundamentals course |
+| Intellipaat | SQL certification course |
+| Simplilearn | Python for Beginners |
 
-## 🚀 Projects
+These are course completions and badges, not claims of passing vendor certification exams.
 
-### 🛍️ StyleMart
-Full-stack e-commerce application built with React, Spring Boot, and MySQL.
+## 05 / GitHub activity
 
-**Tech:** Java • Spring Boot • React • MySQL
+Explore my [public repositories](https://github.com/rachurisampreeth?tab=repositories) and GitHub contribution history.
 
-### 🔐 SQL Injection Investigation & Prevention
-Cybersecurity project focused on detecting, investigating, and preventing SQL injection attacks in a controlled web application.
+## 06 / Connect
 
-**Tech:** Java • Spring Boot • React • MySQL
+I'm interested in software engineering internships, hackathons and collaborative projects involving backend development, distributed systems and cybersecurity.
 
-### 💻 DSA & LeetCode
-Solutions to algorithm and data-structure problems implemented in Java and C++.
-
----
-
-## 📜 Certifications
-
-- AWS Cloud Practitioner Essentials
-- intellipaat sql certification course
-- simplilearn python for beginners course
-- cisco ethical hacker badge
-- bootcamp AZ-900: microsoft Azure fundamentals course
-
----
-
-## 🎯 Currently Learning
-
-- Cybersecurity
-- Data Structures & Algorithms
-- Spring Boot
-- Full-Stack Development
-- Cloud Computing
-
----
-
-## 📫 Connect With Me
-
-- [LinkedIn](https://linkedin.com/in/sampreeth-rachuri-85a633384/)
-- [GitHub](https://github.com/rachurisampreeth)
+[LinkedIn](https://linkedin.com/in/sampreeth-rachuri-85a633384/) | [GitHub](https://github.com/rachurisampreeth) | [LeetCode](https://leetcode.com/u/sampreethrachuri/)
