@@ -1,18 +1,13 @@
 <div align="center">
   <img src="./profile-banner.svg" width="100%" alt="Sampreeth Rachuri, Computer Science and Engineering student at CBIT. Web development, distributed systems and cybersecurity." />
-  <br /><br />
-  <a href="https://linkedin.com/in/sampreeth-rachuri-85a633384/">LinkedIn</a> &nbsp; | &nbsp;
-  <a href="https://github.com/rachurisampreeth?tab=repositories">Repositories</a> &nbsp; | &nbsp;
+ <p align="center">
+  <a href="https://rachurisampreeth.github.io"><b>Portfolio</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/sampreeth-rachuri-85a633384/">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/rachurisampreeth?tab=repositories">Repositories</a>
+  &nbsp; · &nbsp;
   <a href="https://leetcode.com/u/sampreethrachuri/">LeetCode</a>
-</div>
-
-
-
-
-<p align="center">
-  <a href="https://rachurisampreeth.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
 </p>
 
 
