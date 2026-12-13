@@ -6,6 +6,12 @@
   <a href="https://leetcode.com/u/sampreethrachuri/">LeetCode</a>
 </div>
 
+<p align="center">
+  <a href="https://rachurisampreeth.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
+
 ## 01 / About me
 
 I'm a second-year Computer Science and Engineering student at **Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad**. My interests include Java backend development, distributed systems, cybersecurity and full-stack engineering.
